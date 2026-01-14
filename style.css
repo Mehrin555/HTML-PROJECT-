@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #111;
+}
+
+.logo {
+  color: orange;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero span {
+  color: orange;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: orange;
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.about,
+.skills,
+.contact {
+  background: #111;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* Skills */
+.skill-box span {
+  display: inline-block;
+  background: #222;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+}
